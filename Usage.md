@@ -13,8 +13,8 @@ node index.js
 
 Open your browser and enter `http://localhost:9090`
 
-## Toolbar
-The dashboard panel is on the toolbar.  
+## Navigation Bar
+The dashboard panel is on the navigation bar.  
 graphics(layout) is on the top right.
 ![toolbar](https://i.imgur.com/kSjvzMb.png)
 
