@@ -2,7 +2,7 @@
 - [Installation](https://github.com/crs38c28/ssbutw/wiki/Installation)
 - [Languages](https://github.com/crs38c28/ssbutw/wiki/Languages)
 - [Usage](https://github.com/crs38c28/ssbutw/wiki/Usage)
-  - [Setup Stage Ban Pick for Players] (https://github.com/crs38c28/ssbutw/wiki/Setup-Stage-Ban-Pick-for-Players)
+  - [Setup Stage Ban Pick for Players](https://github.com/crs38c28/ssbutw/wiki/Setup-Stage-Ban-Pick-for-Players)
 - Develop
   - [Replicant](https://github.com/crs38c28/ssbutw/wiki/Replicant)
   - [Create my layout](https://github.com/crs38c28/ssbutw/wiki/Create-my-layout)
