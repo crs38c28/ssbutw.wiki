@@ -16,7 +16,8 @@ nodecg.Replicant('tournament').on('change', (newValue, oldValue) => {
 ```js
 {
   event: 'Event/Tournament Name',
-  progress: 'Grand Final',
+  progress: 'Grand Finals',
+  location: 'Tokyo, Japan',
   final: 2,
   // Which Side is the Loser (Only used in Grand Final)
   bo: 3,
