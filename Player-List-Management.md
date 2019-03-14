@@ -40,6 +40,9 @@ You can import players from Challonge.
 - Paste it into the top left text field
 
 ## Smash.gg
+
+**Smash.gg New API is still in Alpha, GraphQL/Function may be changed in the future.**
+
 You can import players from Smash.gg.
 - Get API Key
 - Use event url to get pools (EX: **https://smash.gg/tournament/genesis-6/events/smash-for-switch-singles/**)
